@@ -41,7 +41,10 @@
       "extensions": [
         "ms-dotnettools.csharp",
         "ms-playwright.playwright"
-      ]
+      ],
+      "settings": {
+        "csharp.suppressBuildAssetsNotification": true
+      }
     }
   }
 }
